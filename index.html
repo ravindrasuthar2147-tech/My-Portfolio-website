@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RK Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="nav">
+      <a href="#Home">Home</a>
+      <a href="#Project">Project</a>
+      <a href="#About">About</a>
+      <a href="#Contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="Home" class="Home">
+    <div class="home-card">
+      <h1>Hi, I'm Ravindra Suthar</h1>
+      <p>I build interactive and responsive websites that bring ideas to life. Explore my projects below!</p>
+      <a href="#Project" class="btn">View Projects</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="About" class="About">
+    <div class="about-card">
+      <h2>About Me</h2>
+      <p>Hello! I'm Ravindra, a passionate web developer. I create clean, responsive, and engaging websites that help bring ideas to reality. I love coding, learning new technologies, and improving user experiences.</p>
+      <ul>
+        <li>💻 Frontend: HTML, CSS, JavaScript</li>
+        <li>🎨 UI/UX Design Enthusiast</li>
+        <li>🚀 Always learning & exploring new tech</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Project Section -->
+  <section id="Project" class="Project">
+    <div class="project-card">
+      <h2>My Projects</h2>
+      <div class="projects-grid">
+        <a href="#" class="project-item">business-website</a>
+        <a href="#" class="project-item">Restaurant Website</a>
+        <a href="#" class="project-item">Gym Website</a>
+        <a href="#" class="project-item">Binery Number code</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Contact Section -->
+  <footer id="Contact">
+    <div class="footer-content">
+      <p>© Ravindra Suthar - 2026 | All Rights Reserved</p>
+      <a href="mailto:ravindra.suthar@example.com" class="contact-btn">Contact Me</a>
+    </div>
+  </footer>
+
+  <!-- Scroll Animations -->
+  <script>
+    const sections = document.querySelectorAll('section');
+    window.addEventListener('scroll', () => {
+      sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if(top < window.innerHeight - 100) {
+          sec.classList.add('visible');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
